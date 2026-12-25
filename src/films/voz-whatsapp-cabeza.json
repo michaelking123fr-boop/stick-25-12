@@ -1,0 +1,850 @@
+{
+  "slug": "voz-whatsapp-cabeza",
+  "title": "¿Por qué tu voz en WhatsApp suena horrible?",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "hardCutLoop": true,
+  "emphasisWords": [
+    "voz",
+    "WhatsApp",
+    "rara",
+    "cabeza",
+    "play",
+    "pena",
+    "ajena",
+    "volada",
+    "borrar",
+    "audio",
+    "micrófono",
+    "dañado",
+    "huesos",
+    "dos",
+    "caminos",
+    "aire",
+    "cráneo",
+    "vibran",
+    "oídos",
+    "graves",
+    "profundo",
+    "realmente",
+    "teléfono",
+    "vibración",
+    "cerebro",
+    "rechaza",
+    "loco",
+    "distinta",
+    "mundo",
+    "increíble"
+  ],
+  "cast": {
+    "heroFlow": {
+      "H": 0.36,
+      "skinTone": "#11131a",
+      "outfit": "hoodie-street",
+      "color": "#283040",
+      "accentColor": "#4ad8ff",
+      "hat": "cap-backwards",
+      "hatColor": "#ff2a4b",
+      "chain": "diamond",
+      "tattoos": true,
+      "shoes": "sneakers",
+      "badge": ""
+    },
+    "amigo1": {
+      "H": 0.36,
+      "skinTone": "#11131a",
+      "outfit": "plain",
+      "color": "#3d9470",
+      "hat": "cap-visor",
+      "badge": ""
+    }
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "beat": "P1 Gancho · Nota de voz",
+      "t0": 0.0,
+      "t1": 2.2,
+      "set": "whatsappRoom",
+      "lighting": "day-interior-window",
+      "transitionIn": "cut",
+      "narration": "¿Por qué tu voz en WhatsApp",
+      "camera": {
+        "move": "macro",
+        "exact": true,
+        "from": [0.06, 1.52, 3.22],
+        "to": [-0.04, 1.48, 2.92],
+        "lookAt": [0.0, 1.38, 0.65],
+        "lens": 38
+      },
+      "props": [
+        { "name": "hero_phone", "visible": true, "mode": "play", "from": [0, 1.48, 0.65] }
+      ],
+      "actors": [],
+      "fx": [{ "type": "sparkles", "count": 42 }],
+      "sfx": [{ "at": 0.05, "type": "pop" }]
+    },
+    {
+      "id": "s02",
+      "beat": "P1 Gancho · Pena ajena",
+      "t0": 2.2,
+      "t1": 4.2,
+      "set": "whatsappRoom",
+      "lighting": "day-interior-window",
+      "transitionIn": "cut",
+      "narration": "suena tan rara…",
+      "camera": {
+        "move": "snapZoom",
+        "from": [0.08, 1.24, 3.38],
+        "to": [0.02, 1.2, 2.95],
+        "lookAt": [0.0, 0.88, -0.1],
+        "lens": 36
+      },
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0.0, -0.1],
+          "facing": 1,
+          "pose": "facepalm",
+          "heldProp": "phone",
+          "poses": [
+            { "at": 0.0, "pose": "hold-lantern" },
+            { "at": 0.55, "pose": "facepalm" }
+          ],
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "grimace", "extras": ["blush", "sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "impact-lines", "at": 0.08, "duration": 0.34, "scale": 1.15, "pos": [0.0, 1.46, 0.25] }],
+      "sfx": [{ "at": 0.08, "type": "thud" }]
+    },
+    {
+      "id": "s03",
+      "beat": "P1 Gancho · Comparada",
+      "t0": 4.2,
+      "t1": 6.5,
+      "set": "whatsappRoom",
+      "lighting": "day-interior-window",
+      "transitionIn": "cut",
+      "narration": "comparada con la que oyes en tu cabeza?",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.18, 1.28, 3.92],
+        "to": [0.04, 1.22, 3.58],
+        "lookAt": [0.0, 0.82, -0.45],
+        "lens": 32
+      },
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-0.52, 0.0, -0.15],
+          "facing": 1,
+          "pose": "shrug",
+          "faces": [
+            { "at": 0.0, "face": "squint", "brows": "worried", "mouth": "grimace", "extras": ["blush", "sweat-drop"] }
+          ]
+        },
+        {
+          "id": "amigo1",
+          "pos": [0.68, 0.38, -1.18],
+          "facing": -1,
+          "pose": "sit",
+          "faces": [
+            { "at": 0.0, "face": "side", "brows": "one-up", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 28 }],
+      "sfx": []
+    },
+    {
+      "id": "s04",
+      "beat": "P2 Borrar · Pones play",
+      "t0": 6.5,
+      "t1": 8.5,
+      "set": "whatsappRoom",
+      "lighting": "day-interior-window",
+      "transitionIn": "cut",
+      "narration": "Apenas le pones play",
+      "camera": {
+        "move": "handheld",
+        "handheldAmp": 0.025,
+        "from": [-0.08, 1.22, 3.45],
+        "to": [0.04, 1.2, 3.12],
+        "lookAt": [0.0, 0.88, -0.1],
+        "lens": 34
+      },
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0.0, -0.1],
+          "facing": 1,
+          "pose": "hold-lantern",
+          "heldProp": "phone",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "o", "extras": ["blush", "stress-lines"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 24 }],
+      "sfx": [{ "at": 0.1, "type": "pop" }]
+    },
+    {
+      "id": "s05",
+      "beat": "P2 Borrar · Botón rojo",
+      "t0": 8.5,
+      "t1": 10.8,
+      "set": "whatsappRoom",
+      "lighting": "day-interior-window",
+      "transitionIn": "whipPan",
+      "narration": "te da pena ajena escucharla… y de volada",
+      "camera": {
+        "move": "handheld",
+        "handheldAmp": 0.042,
+        "from": [0.1, 1.48, 3.48],
+        "to": [-0.08, 1.42, 3.12],
+        "lookAt": [0.0, 1.28, 0.65],
+        "lens": 38
+      },
+      "props": [
+        { "name": "hero_phone", "visible": true, "mode": "play", "deletePulse": true, "shake": true, "from": [0.0, 1.48, 0.65] },
+        { "name": "hero_delete_fx", "visible": true }
+      ],
+      "actors": [],
+      "fx": [
+        { "type": "impact-lines", "at": 0.35, "duration": 0.35, "scale": 1.2, "pos": [0.0, 1.18, 0.78] }
+      ],
+      "sfx": [{ "at": 0.12, "type": "alarm" }]
+    },
+    {
+      "id": "s06",
+      "beat": "P2 Borrar · Amigo calma",
+      "t0": 10.8,
+      "t1": 13.0,
+      "set": "whatsappRoom",
+      "lighting": "day-interior-window",
+      "transitionIn": "cut",
+      "narration": "quieres borrar el audio.",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.12, 1.26, 3.95],
+        "to": [-0.06, 1.22, 3.62],
+        "lookAt": [0.0, 0.84, -0.42],
+        "lens": 32
+      },
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-0.58, 0.0, -0.15],
+          "facing": 1,
+          "pose": "facepalm",
+          "faces": [
+            { "at": 0.0, "face": "squint", "brows": "worried", "mouth": "grimace", "extras": ["stress-lines", "sweat-drop"] }
+          ]
+        },
+        {
+          "id": "amigo1",
+          "pos": [0.64, 0.36, -1.16],
+          "facing": -1,
+          "pose": "wave",
+          "poses": [
+            { "at": 0.0, "pose": "sit" },
+            { "at": 0.75, "pose": "wave" }
+          ],
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 26 }],
+      "sfx": [{ "at": 0.25, "type": "pop" }]
+    },
+    {
+      "id": "s07",
+      "beat": "P3 Culpa · Dos celulares",
+      "t0": 13.0,
+      "t1": 15.0,
+      "set": "whatsappRoom",
+      "lighting": "day-interior-window",
+      "transitionIn": "cut",
+      "narration": "Muchos piensan que el micrófono",
+      "camera": {
+        "move": "pushIn",
+        "from": [-0.08, 1.24, 3.62],
+        "to": [0.06, 1.2, 3.25],
+        "lookAt": [0.0, 0.86, 0.0],
+        "lens": 34
+      },
+      "props": [
+        { "name": "two_phones_prop", "visible": true }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0.0, -0.12],
+          "facing": 1,
+          "pose": "shrug",
+          "faces": [
+            { "at": 0.0, "face": "side", "brows": "one-up", "mouth": "line", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 28 }],
+      "sfx": [{ "at": 0.1, "type": "whoosh" }]
+    },
+    {
+      "id": "s08",
+      "beat": "P3 Culpa · Revisando",
+      "t0": 15.0,
+      "t1": 17.0,
+      "set": "whatsappRoom",
+      "lighting": "day-interior-window",
+      "transitionIn": "cut",
+      "narration": "del celular está dañado.",
+      "camera": {
+        "move": "arcRight",
+        "from": [0.16, 1.26, 3.55],
+        "to": [-0.08, 1.22, 3.28],
+        "lookAt": [0.0, 0.86, 0.0],
+        "lens": 34
+      },
+      "props": [
+        { "name": "two_phones_prop", "visible": true }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0.0, -0.12],
+          "facing": 1,
+          "pose": "point",
+          "poses": [
+            { "at": 0.0, "pose": "shrug" },
+            { "at": 0.85, "pose": "point" }
+          ],
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "one-up", "mouth": "o", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 24 }],
+      "sfx": []
+    },
+    {
+      "id": "s09",
+      "beat": "P3 Culpa · Huesos Rayos X",
+      "t0": 17.0,
+      "t1": 19.0,
+      "set": "skullSoundCross",
+      "lighting": "control-room-blue",
+      "transitionIn": "flashCut",
+      "narration": "Pero la culpa la tienen tus huesos.",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.12, 1.24, 3.55],
+        "to": [-0.04, 1.22, 3.18],
+        "lookAt": [0.0, 0.9, 0.0],
+        "lens": 34
+      },
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0.0, 0.0],
+          "facing": 1,
+          "xray": true,
+          "xrayBone": true,
+          "pose": "stand",
+          "faces": [{ "at": 0.0, "face": "wide", "brows": "raised", "mouth": "o" }]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 62 }],
+      "sfx": [{ "at": 0.05, "type": "sparkle" }]
+    },
+    {
+      "id": "s10",
+      "beat": "P4 Caminos · Dos vías",
+      "t0": 19.0,
+      "t1": 21.8,
+      "set": "whatsappRoom",
+      "lighting": "day-interior-window",
+      "transitionIn": "whipPan",
+      "narration": "Cuando hablas, tu voz viaja por dos caminos distintos:",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.08, 1.24, 3.58],
+        "to": [-0.04, 1.22, 3.25],
+        "lookAt": [0.0, 0.88, 0.0],
+        "lens": 34
+      },
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0.0, 0.0],
+          "facing": 1,
+          "speaking": true,
+          "pose": "point",
+          "poses": [
+            { "at": 0.0, "pose": "hand-on-hip" },
+            { "at": 1.2, "pose": "point" }
+          ],
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "raised", "mouth": "talk-a" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 28 }],
+      "sfx": [{ "at": 0.1, "type": "whoosh" }]
+    },
+    {
+      "id": "s11",
+      "beat": "P4 Caminos · Por el aire",
+      "t0": 21.8,
+      "t1": 24.6,
+      "set": "whatsappRoom",
+      "lighting": "day-interior-window",
+      "transitionIn": "followObject",
+      "narration": "por el aire afuera…",
+      "camera": {
+        "move": "arcLeft",
+        "from": [0.22, 1.28, 3.45],
+        "to": [-0.14, 1.24, 3.18],
+        "lookAt": [0.1, 0.96, 0.05],
+        "lens": 34
+      },
+      "props": [
+        { "name": "air_waves_group", "visible": true }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-0.18, 0.0, 0.0],
+          "facing": 1,
+          "speaking": true,
+          "pose": "wave",
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "raised", "mouth": "talk-o" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 32 }],
+      "sfx": [{ "at": 0.15, "type": "whoosh" }]
+    },
+    {
+      "id": "s12",
+      "beat": "P4 Caminos · Por cráneo",
+      "t0": 24.6,
+      "t1": 27.5,
+      "set": "skullSoundCross",
+      "lighting": "control-room-blue",
+      "transitionIn": "followObject",
+      "narration": "y por dentro de tu cráneo.",
+      "camera": {
+        "move": "pushIn",
+        "exact": true,
+        "from": [0.14, 1.32, 3.65],
+        "to": [-0.04, 1.26, 3.28],
+        "lookAt": [0.06, 1.14, 0.08],
+        "lens": 34
+      },
+      "props": [
+        { "name": "skull_profile_model", "visible": true, "vibrate": true, "showAir": true, "showBone": true, "mismatch": false }
+      ],
+      "actors": [],
+      "fx": [{ "type": "sparkles", "count": 56 }],
+      "sfx": [{ "at": 0.1, "type": "sparkle" }]
+    },
+    {
+      "id": "s13",
+      "beat": "P5 Graves · Huesos vibran",
+      "t0": 27.5,
+      "t1": 30.8,
+      "set": "skullSoundCross",
+      "lighting": "control-room-blue",
+      "transitionIn": "cut",
+      "narration": "Tus huesos vibran directo hacia tus oídos",
+      "camera": {
+        "move": "handheld",
+        "handheldAmp": 0.022,
+        "from": [0.12, 1.24, 3.65],
+        "to": [-0.06, 1.2, 3.3],
+        "lookAt": [0.0, 0.9, 0.0],
+        "lens": 34
+      },
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0.0, 0.0],
+          "facing": 1,
+          "xray": true,
+          "xrayBone": true,
+          "pose": "stand",
+          "faces": [{ "at": 0.0, "face": "dot", "brows": "raised", "mouth": "o" }]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 72 }],
+      "sfx": [{ "at": 0.1, "type": "thud" }]
+    },
+    {
+      "id": "s14",
+      "beat": "P5 Graves · Sube EQ",
+      "t0": 30.8,
+      "t1": 33.6,
+      "set": "whatsappRoom",
+      "lighting": "day-interior-window",
+      "transitionIn": "whipPan",
+      "narration": "y aumentan los tonos graves…",
+      "camera": {
+        "move": "pushIn",
+        "exact": true,
+        "from": [0.06, 1.44, 3.35],
+        "to": [-0.04, 1.4, 2.98],
+        "lookAt": [0.0, 1.38, -0.32],
+        "lens": 34
+      },
+      "props": [
+        { "name": "voice_eq_panel", "visible": true, "eqMode": "bassBoost", "from": [0.0, 1.48, -0.32] }
+      ],
+      "actors": [],
+      "fx": [{ "type": "sparkles", "count": 64 }],
+      "sfx": [{ "at": 0.1, "type": "sparkle" }]
+    },
+    {
+      "id": "s15",
+      "beat": "P5 Graves · Voz de locutor",
+      "t0": 33.6,
+      "t1": 36.5,
+      "set": "whatsappRoom",
+      "lighting": "day-interior-window",
+      "transitionIn": "cut",
+      "narration": "haciendo que suenes súper profundo.",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.12, 1.26, 4.25],
+        "to": [-0.04, 1.22, 3.92],
+        "lookAt": [0.0, 0.9, -0.18],
+        "lens": 32
+      },
+      "props": [
+        { "name": "voice_eq_panel", "visible": true, "eqMode": "bassBoost", "from": [0.56, 1.48, -0.35] }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-0.62, 0.0, -0.05],
+          "facing": 1,
+          "pose": "hand-on-hip",
+          "poses": [
+            { "at": 0.0, "pose": "hand-on-hip" },
+            { "at": 1.25, "pose": "arms-crossed" }
+          ],
+          "faces": [
+            { "at": 0.0, "face": "smug", "brows": "one-up", "mouth": "smirk" },
+            { "at": 1.4, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 60 }],
+      "sfx": [{ "at": 0.2, "type": "pop" }]
+    },
+    {
+      "id": "s16",
+      "beat": "P6 Micrófono · Pausa",
+      "t0": 36.5,
+      "t1": 38.5,
+      "set": "whatsappRoom",
+      "lighting": "day-interior-window",
+      "transitionIn": "cut",
+      "narration": "Eso pasa dentro de tu cabeza.",
+      "camera": {
+        "move": "pushIn",
+        "from": [-0.06, 1.22, 3.45],
+        "to": [0.04, 1.2, 3.16],
+        "lookAt": [0.0, 0.88, -0.1],
+        "lens": 34
+      },
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0.0, -0.1],
+          "facing": 1,
+          "pose": "salute",
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "one-up", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 26 }],
+      "sfx": []
+    },
+    {
+      "id": "s17",
+      "beat": "P6 Micrófono · Giro rápido",
+      "t0": 38.5,
+      "t1": 40.6,
+      "set": "whatsappRoom",
+      "lighting": "day-interior-window",
+      "transitionIn": "whipPan",
+      "narration": "¿Pero qué capta realmente",
+      "camera": {
+        "move": "macro",
+        "exact": true,
+        "from": [0.18, 1.02, 2.75],
+        "to": [0.06, 0.72, 2.28],
+        "lookAt": [0.0, 0.68, 0.65],
+        "lens": 40
+      },
+      "props": [
+        { "name": "hero_phone", "visible": true, "mode": "mic", "from": [0.0, 1.48, 0.65] },
+        { "name": "phone_air_waves", "visible": true }
+      ],
+      "actors": [],
+      "fx": [{ "type": "sparkles", "count": 32 }],
+      "sfx": [{ "at": 0.05, "type": "whoosh" }]
+    },
+    {
+      "id": "s18",
+      "beat": "P6 Micrófono · Macro aire",
+      "t0": 40.6,
+      "t1": 42.5,
+      "set": "whatsappRoom",
+      "lighting": "day-interior-window",
+      "transitionIn": "cut",
+      "narration": "el micrófono cuando mandas un audio?",
+      "camera": {
+        "move": "macro",
+        "exact": true,
+        "from": [0.12, 0.6, 2.15],
+        "to": [-0.04, 0.56, 1.88],
+        "lookAt": [0.0, 0.54, 0.65],
+        "lens": 44
+      },
+      "props": [
+        { "name": "hero_phone", "visible": true, "mode": "mic", "from": [0.0, 1.48, 0.65] },
+        { "name": "phone_air_waves", "visible": true }
+      ],
+      "actors": [],
+      "fx": [{ "type": "sparkles", "count": 36 }],
+      "sfx": [{ "at": 0.1, "type": "pop" }]
+    },
+    {
+      "id": "s19",
+      "beat": "P7 Rechazo · Sin graves",
+      "t0": 42.5,
+      "t1": 46.2,
+      "set": "whatsappRoom",
+      "lighting": "day-interior-window",
+      "transitionIn": "whipPan",
+      "narration": "El teléfono solo graba el sonido del aire, sin esa vibración grave…",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.12, 1.26, 4.25],
+        "to": [-0.04, 1.22, 3.92],
+        "lookAt": [0.0, 0.9, -0.18],
+        "lens": 32
+      },
+      "props": [
+        { "name": "voice_eq_panel", "visible": true, "eqMode": "thinHigh", "from": [0.56, 1.48, -0.35] }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-0.62, 0.0, -0.05],
+          "facing": 1,
+          "pose": "shrug",
+          "poses": [
+            { "at": 0.0, "pose": "point" },
+            { "at": 1.6, "pose": "shrug" }
+          ],
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "one-up", "mouth": "o", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 26 }],
+      "sfx": [{ "at": 0.12, "type": "thud" }]
+    },
+    {
+      "id": "s20",
+      "beat": "P7 Rechazo · Alerta ≠",
+      "t0": 46.2,
+      "t1": 49.2,
+      "set": "skullSoundCross",
+      "lighting": "control-room-blue",
+      "transitionIn": "redFlash",
+      "narration": "y por eso tu cerebro",
+      "camera": {
+        "move": "pushIn",
+        "exact": true,
+        "from": [0.14, 1.32, 3.65],
+        "to": [-0.04, 1.28, 3.3],
+        "lookAt": [0.08, 1.18, 0.08],
+        "lens": 34
+      },
+      "lightEvents": [
+        { "type": "alarm-red", "at": 0.0, "duration": 2.4 }
+      ],
+      "props": [
+        { "name": "skull_profile_model", "visible": true, "vibrate": false, "showAir": true, "showBone": false, "mismatch": true }
+      ],
+      "actors": [],
+      "fx": [{ "type": "sparkles", "count": 48 }],
+      "sfx": [{ "at": 0.05, "type": "alarm" }]
+    },
+    {
+      "id": "s21",
+      "beat": "P7 Rechazo · Mueca",
+      "t0": 49.2,
+      "t1": 52.0,
+      "set": "skullSoundCross",
+      "lighting": "control-room-blue",
+      "transitionIn": "cut",
+      "narration": "la rechaza.",
+      "camera": {
+        "move": "handheld",
+        "handheldAmp": 0.025,
+        "from": [0.08, 1.22, 3.55],
+        "to": [-0.06, 1.2, 3.22],
+        "lookAt": [0.0, 0.9, 0.0],
+        "lens": 34
+      },
+      "lightEvents": [
+        { "type": "alarm-red", "at": 0.0, "duration": 1.6 }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0.0, 0.0],
+          "facing": 1,
+          "xray": true,
+          "xrayBone": false,
+          "brainAlert": true,
+          "brainMismatch": true,
+          "pose": "facepalm",
+          "faces": [
+            { "at": 0.0, "face": "squint", "brows": "worried", "mouth": "grimace", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 44 }],
+      "sfx": [{ "at": 0.1, "type": "thud" }]
+    },
+    {
+      "id": "s22",
+      "beat": "P8 Remate · Sala alegre",
+      "t0": 52.0,
+      "t1": 54.2,
+      "set": "whatsappRoom",
+      "lighting": "exterior-sunny",
+      "transitionIn": "cut",
+      "narration": "Lo más loco es que así de distinta",
+      "camera": {
+        "move": "revealPullback",
+        "from": [0.0, 1.24, 3.55],
+        "to": [0.0, 1.18, 2.85],
+        "lookAt": [0.0, 0.86, -0.45],
+        "lens": 32
+      },
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-0.58, 0.0, -0.15],
+          "facing": 1,
+          "pose": "stand",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "raised", "mouth": "o" }
+          ]
+        },
+        {
+          "id": "amigo1",
+          "pos": [0.64, 0.36, -1.16],
+          "facing": -1,
+          "pose": "sit",
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 28 }],
+      "sfx": [{ "at": 0.1, "type": "whoosh" }]
+    },
+    {
+      "id": "s23",
+      "beat": "P8 Remate · Todo el mundo",
+      "t0": 54.2,
+      "t1": 56.1,
+      "set": "whatsappRoom",
+      "lighting": "exterior-sunny",
+      "transitionIn": "cut",
+      "narration": "te escucha todo el mundo…",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.1, 1.22, 4.05],
+        "to": [-0.04, 1.2, 3.72],
+        "lookAt": [0.0, 0.84, -0.45],
+        "lens": 32
+      },
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-0.58, 0.0, -0.15],
+          "facing": 1,
+          "pose": "point",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "one-up", "mouth": "line" }
+          ]
+        },
+        {
+          "id": "amigo1",
+          "pos": [0.64, 0.36, -1.16],
+          "facing": -1,
+          "pose": "wave",
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 32 }],
+      "sfx": []
+    },
+    {
+      "id": "s24",
+      "beat": "P8 Cierre · Corte en seco",
+      "t0": 56.1,
+      "t1": 58.0,
+      "set": "whatsappRoom",
+      "lighting": "exterior-sunny",
+      "transitionIn": "cut",
+      "narration": "aunque en tu cabeza suenes increíble.",
+      "camera": {
+        "move": "revealPullback",
+        "from": [0.0, 1.22, 3.85],
+        "to": [0.0, 1.18, 3.05],
+        "lookAt": [0.0, 0.86, -0.45],
+        "lens": 32
+      },
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-0.58, 0.0, -0.15],
+          "facing": 1,
+          "pose": "shrug",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "one-up", "mouth": "smirk" }
+          ]
+        },
+        {
+          "id": "amigo1",
+          "pos": [0.64, 0.36, -1.16],
+          "facing": -1,
+          "pose": "wave",
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 36 }],
+      "sfx": []
+    }
+  ]
+}

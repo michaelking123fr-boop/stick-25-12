@@ -1,0 +1,861 @@
+{
+  "slug": "santa-coca-mito",
+  "title": "El gran mito navideño: ¿De verdad Coca-Cola pintó a Santa Claus de rojo?",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "hardCutLoop": true,
+  "emphasisWords": [
+    "Coca-Cola",
+    "Santa",
+    "Claus",
+    "rojo",
+    "mito",
+    "navideño",
+    "verde",
+    "1931",
+    "falsa",
+    "refresco",
+    "existía",
+    "revistas",
+    "postales",
+    "barba",
+    "blanca",
+    "Thomas",
+    "Nast",
+    "1863",
+    "sesenta",
+    "ocho",
+    "antes",
+    "mérito",
+    "Haddon",
+    "Sundblom",
+    "abuelito",
+    "alegre",
+    "realista",
+    "planeta",
+    "inventaron",
+    "inolvidable",
+    "cuento"
+  ],
+  "cast": {
+    "heroFlow": {
+      "H": 0.36,
+      "skinTone": "#11131a",
+      "outfit": "hoodie-street",
+      "color": "#b81d2a",
+      "accentColor": "#ffd84a",
+      "hat": "santa-hat",
+      "tattoos": true,
+      "shoes": "sneakers",
+      "chain": "diamond",
+      "badge": ""
+    },
+    "amigo1": {
+      "H": 0.36,
+      "skinTone": "#11131a",
+      "outfit": "plain",
+      "color": "#2a7a4b",
+      "hat": "cap-visor",
+      "shoes": "sneakers",
+      "badge": ""
+    }
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "beat": "P1 Gancho · Macro botella valla 1931",
+      "t0": 0.0,
+      "t1": 1.8,
+      "set": "santaCocaWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "¿De verdad Coca-Cola",
+      "camera": {
+        "move": "macro",
+        "exact": true,
+        "from": [0.24, 8.2, -1.6],
+        "to": [0.0, 7.85, -2.05],
+        "lookAt": [0.0, 7.8, -4.62],
+        "lens": 40
+      },
+      "props": [],
+      "actors": [],
+      "fx": [{ "type": "sparkles", "count": 58 }],
+      "sfx": [{ "at": 0.05, "type": "pop" }]
+    },
+    {
+      "id": "s02",
+      "beat": "P1 Gancho · Aéreo calle 1931 + camión",
+      "t0": 1.8,
+      "t1": 4.0,
+      "set": "santaCocaWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "pintó a Santa Claus de rojo…",
+      "camera": {
+        "move": "revealPullback",
+        "from": [-0.8, 6.2, 5.2],
+        "to": [0.4, 5.2, 7.0],
+        "lookAt": [0.0, 1.9, -1.8],
+        "lens": 34
+      },
+      "props": [
+        {
+          "name": "camion_rojo",
+          "from": [-8.5, 0, -1.6],
+          "moveTo": [5.8, 0, -1.6],
+          "spinWheels": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0, 1.6],
+          "facing": 1,
+          "pose": "point",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "raised", "mouth": "talk-o" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 48 }],
+      "sfx": [{ "at": 0.08, "type": "whoosh" }]
+    },
+    {
+      "id": "s03",
+      "beat": "P1 Gancho · Contrapicado bajo heroFlow",
+      "t0": 4.0,
+      "t1": 6.5,
+      "set": "santaCocaWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "o todos nos tragamos el mito navideño?",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.6, 0.28, 3.85],
+        "to": [0.35, 0.34, 3.55],
+        "lookAt": [0.0, 1.02, 1.2],
+        "lens": 32
+      },
+      "props": [],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0, 1.2],
+          "facing": 1,
+          "pose": "shrug",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "squint", "brows": "one-up", "mouth": "talk-o" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 42 }],
+      "sfx": [{ "at": 0.2, "type": "pop" }]
+    },
+    {
+      "id": "s04",
+      "beat": "P2 Mito verde · followActor amigo1",
+      "t0": 6.5,
+      "t1": 8.3,
+      "set": "santaCocaWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "Todo el mundo jura",
+      "camera": {
+        "move": "pushIn",
+        "followActor": "amigo1",
+        "from": [-0.2, 1.25, 5.2],
+        "to": [1.8, 1.25, 4.95],
+        "lookAt": [0.6, 1.0, 0.6],
+        "lens": 34
+      },
+      "props": [],
+      "actors": [
+        {
+          "id": "amigo1",
+          "pos": [-0.8, 0, 1.4],
+          "moveTo": [1.4, 0, 1.1],
+          "cycle": "walk",
+          "facing": 1,
+          "pose": "point",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 32 }],
+      "sfx": [{ "at": 0.1, "type": "pop" }]
+    },
+    {
+      "id": "s05",
+      "beat": "P2 Mito verde · arcLeft vitrina verde",
+      "t0": 8.3,
+      "t1": 10.4,
+      "set": "santaCocaWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "que antes siempre vestía de verde…",
+      "camera": {
+        "move": "arcLeft",
+        "exact": true,
+        "from": [1.85, 1.62, 1.35],
+        "to": [2.25, 1.56, 0.85],
+        "lookAt": [2.28, 1.48, -2.42],
+        "lens": 38
+      },
+      "props": [],
+      "actors": [],
+      "fx": [{ "type": "dust", "count": 46 }],
+      "sfx": []
+    },
+    {
+      "id": "s06",
+      "beat": "P2 Mito verde · whipPan camión + valla",
+      "t0": 10.4,
+      "t1": 13.0,
+      "set": "santaCocaWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "whipPan",
+      "narration": "hasta que salió su anuncio en 1931.",
+      "camera": {
+        "move": "whipPan",
+        "exact": true,
+        "from": [-2.8, 3.2, 6.2],
+        "to": [0.2, 3.6, 5.8],
+        "lookAt": [0.0, 3.8, -3.5],
+        "lens": 32
+      },
+      "props": [
+        {
+          "name": "camion_rojo",
+          "from": [-9.5, 0, -1.6],
+          "moveTo": [8.5, 0, -1.6],
+          "spinWheels": true
+        }
+      ],
+      "actors": [],
+      "fx": [{ "type": "sparkles", "count": 64 }],
+      "sfx": [{ "at": 0.04, "type": "whoosh" }, { "at": 0.65, "type": "sparkle" }]
+    },
+    {
+      "id": "s07",
+      "beat": "P3 Rompiendo mito · Plano bajo heroico",
+      "t0": 13.0,
+      "t1": 15.0,
+      "set": "santaCocaWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "flashCut",
+      "narration": "Pero esa historia es falsa.",
+      "camera": {
+        "move": "snapZoom",
+        "from": [0.0, 0.36, 4.1],
+        "to": [0.0, 0.42, 3.65],
+        "lookAt": [0.0, 0.96, 1.2],
+        "lens": 34
+      },
+      "props": [],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0, 1.4],
+          "moveTo": [0.0, 0, 1.0],
+          "facing": 1,
+          "pose": "facepalm",
+          "poses": [
+            { "at": 0.0, "pose": "facepalm" },
+            { "at": 0.85, "pose": "arms-crossed" }
+          ],
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "squint", "brows": "angry", "mouth": "grimace" },
+            { "at": 0.85, "face": "squint", "brows": "one-up", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "impact-lines", "at": 0.0, "duration": 0.45 }],
+      "sfx": [{ "at": 0.02, "type": "thud" }]
+    },
+    {
+      "id": "s08",
+      "beat": "P3 Rompiendo mito · arcRight heroFlow",
+      "t0": 15.0,
+      "t1": 16.8,
+      "set": "santaCocaWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "Décadas antes del famoso refresco…",
+      "camera": {
+        "move": "arcRight",
+        "from": [-0.35, 1.24, 4.25],
+        "to": [0.25, 1.20, 3.85],
+        "lookAt": [0.0, 0.96, 1.2],
+        "lens": 34
+      },
+      "props": [],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0, 1.2],
+          "facing": 1,
+          "pose": "hand-on-hip",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "smug", "brows": "one-up", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 32 }],
+      "sfx": [{ "at": 0.1, "type": "pop" }]
+    },
+    {
+      "id": "s09",
+      "beat": "P3 Rompiendo mito · Vitrina lado rojo",
+      "t0": 16.8,
+      "t1": 18.5,
+      "set": "santaCocaWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "el traje rojo ya existía.",
+      "camera": {
+        "move": "pushIn",
+        "exact": true,
+        "from": [3.35, 1.58, 1.45],
+        "to": [3.42, 1.52, 0.85],
+        "lookAt": [3.42, 1.48, -2.42],
+        "lens": 38
+      },
+      "props": [],
+      "actors": [],
+      "fx": [{ "type": "sparkles", "count": 56 }],
+      "sfx": [{ "at": 0.12, "type": "sparkle" }]
+    },
+    {
+      "id": "s10",
+      "beat": "P4 Viaje a 1863 · flyTo Taller 1863",
+      "t0": 18.5,
+      "t1": 20.6,
+      "set": "santaCocaWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "whipPan",
+      "narration": "En revistas y postales viejas",
+      "camera": {
+        "move": "flyTo",
+        "exact": true,
+        "from": [14.0, 6.2, -6.5],
+        "to": [28.0, 2.55, -13.0],
+        "lookAt": [28.4, 2.05, -19.0],
+        "lens": 34
+      },
+      "props": [],
+      "actors": [],
+      "fx": [{ "type": "sparkles", "count": 56 }],
+      "sfx": [{ "at": 0.04, "type": "whoosh" }]
+    },
+    {
+      "id": "s11",
+      "beat": "P4 Viaje a 1863 · followActor junto a revista",
+      "t0": 20.6,
+      "t1": 22.8,
+      "set": "santaCocaWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "Santa ya salía vestido de rojo",
+      "camera": {
+        "move": "pushIn",
+        "followActor": "heroFlow",
+        "from": [26.8, 1.25, -12.6],
+        "to": [27.8, 1.22, -13.0],
+        "lookAt": [27.6, 1.15, -17.0],
+        "lens": 34
+      },
+      "props": [],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [26.2, 0, -16.8],
+          "moveTo": [27.5, 0, -16.6],
+          "cycle": "walk",
+          "facing": 1,
+          "pose": "point",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "raised", "mouth": "talk-a" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 32 }],
+      "sfx": []
+    },
+    {
+      "id": "s12",
+      "beat": "P4 Viaje a 1863 · Amigo con farol asombrado",
+      "t0": 22.8,
+      "t1": 25.0,
+      "set": "santaCocaWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "con su enorme barba blanca.",
+      "camera": {
+        "move": "snapZoom",
+        "from": [28.0, 1.22, -12.8],
+        "to": [28.0, 1.18, -13.3],
+        "lookAt": [28.0, 0.96, -16.8],
+        "lens": 35
+      },
+      "props": [],
+      "actors": [
+        {
+          "id": "amigo1",
+          "pos": [28.0, 0, -16.8],
+          "facing": 1,
+          "pose": "hold-lantern",
+          "heldProp": "lantern",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "raised", "mouth": "o" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 32 }],
+      "sfx": [{ "at": 0.14, "type": "pop" }]
+    },
+    {
+      "id": "s13",
+      "beat": "P5 Prueba 1863 · Thomas Nast",
+      "t0": 25.0,
+      "t1": 27.0,
+      "set": "santaCocaWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "El dibujante Thomas Nast",
+      "camera": {
+        "move": "pushIn",
+        "from": [27.0, 0.45, -12.4],
+        "to": [27.2, 0.55, -12.85],
+        "lookAt": [27.8, 1.22, -17.6],
+        "lens": 34
+      },
+      "props": [],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [27.0, 0, -16.6],
+          "facing": 1,
+          "pose": "point",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "raised", "mouth": "talk-a" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 28 }],
+      "sfx": [{ "at": 0.08, "type": "pop" }]
+    },
+    {
+      "id": "s14",
+      "beat": "P5 Prueba 1863 · Macro girando magazine_1863",
+      "t0": 27.0,
+      "t1": 29.2,
+      "set": "santaCocaWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "ya lo pintó así en 1863…",
+      "camera": {
+        "move": "macro",
+        "exact": true,
+        "from": [27.35, 2.38, -15.4],
+        "to": [27.62, 2.24, -15.95],
+        "lookAt": [27.65, 2.22, -19.0],
+        "lens": 40
+      },
+      "props": [
+        {
+          "name": "magazine_1863",
+          "from": [28.4, 2.05, -19.0],
+          "rotateTo": [0, 0.16, 0]
+        }
+      ],
+      "actors": [],
+      "fx": [{ "type": "sparkles", "count": 68 }],
+      "sfx": [{ "at": 0.1, "type": "sparkle" }]
+    },
+    {
+      "id": "s15",
+      "beat": "P5 Prueba 1863 · Aéreo salto amigo1",
+      "t0": 29.2,
+      "t1": 31.5,
+      "set": "santaCocaWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "¡sesenta y ocho años antes!",
+      "camera": {
+        "move": "snapZoom",
+        "from": [28.0, 4.2, -11.4],
+        "to": [28.0, 3.85, -11.9],
+        "lookAt": [28.0, 1.0, -16.8],
+        "lens": 34
+      },
+      "props": [],
+      "actors": [
+        {
+          "id": "amigo1",
+          "pos": [27.15, 0, -16.8],
+          "facing": 1,
+          "jumpArc": 0.45,
+          "pose": "shrug",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "o", "extras": ["sweat-drop"] }
+          ]
+        },
+        {
+          "id": "heroFlow",
+          "pos": [28.85, 0, -16.8],
+          "facing": -1,
+          "pose": "hand-on-hip",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "smug", "brows": "one-up", "mouth": "grin-teeth" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "impact-lines", "at": 0.0, "duration": 0.42 }],
+      "sfx": [{ "at": 0.05, "type": "pop" }, { "at": 0.24, "type": "thud" }]
+    },
+    {
+      "id": "s16",
+      "beat": "P6 Segundo gancho · Caminando a cámara",
+      "t0": 31.5,
+      "t1": 33.4,
+      "set": "santaCocaWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "Espera… entonces ¿qué hizo",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.0, 1.24, 4.35],
+        "to": [0.0, 1.20, 3.85],
+        "lookAt": [0.0, 0.96, 1.2],
+        "lens": 34
+      },
+      "props": [],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0, 0.4],
+          "moveTo": [0.0, 0, 1.4],
+          "cycle": "walk",
+          "facing": 1,
+          "pose": "stand",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "one-up", "mouth": "talk-o" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 32 }],
+      "sfx": [{ "at": 0.08, "type": "pop" }]
+    },
+    {
+      "id": "s17",
+      "beat": "P6 Segundo gancho · handheld bajo tenso",
+      "t0": 33.4,
+      "t1": 35.6,
+      "set": "santaCocaWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "Coca-Cola para llevarse todo el mérito?",
+      "camera": {
+        "move": "handheld",
+        "handheldAmp": 0.028,
+        "from": [0.0, 0.35, 3.9],
+        "to": [0.0, 0.38, 3.65],
+        "lookAt": [0.0, 0.98, 1.2],
+        "lens": 34
+      },
+      "props": [],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0, 1.2],
+          "facing": 1,
+          "pose": "shrug",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "side", "brows": "one-up", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 38 }],
+      "sfx": []
+    },
+    {
+      "id": "s18",
+      "beat": "P6 Segundo gancho · whipPan a Galería Sundblom",
+      "t0": 35.6,
+      "t1": 37.5,
+      "set": "santaCocaWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "whipPan",
+      "narration": "Contrató al artista Haddon Sundblom.",
+      "camera": {
+        "move": "whipPan",
+        "exact": true,
+        "from": [-14.0, 5.2, -7.0],
+        "to": [-25.6, 2.65, -11.2],
+        "lookAt": [-25.8, 2.55, -18.2],
+        "lens": 34
+      },
+      "props": [],
+      "actors": [],
+      "fx": [{ "type": "sparkles", "count": 64 }],
+      "sfx": [{ "at": 0.04, "type": "whoosh" }, { "at": 0.55, "type": "sparkle" }]
+    },
+    {
+      "id": "s19",
+      "beat": "P7 Galería · Comparación 1863 vs Sundblom",
+      "t0": 37.5,
+      "t1": 40.0,
+      "set": "santaCocaWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "Él tomó esa figura antigua",
+      "camera": {
+        "move": "arcLeft",
+        "exact": true,
+        "from": [-26.2, 2.8, -8.4],
+        "to": [-26.8, 2.7, -8.9],
+        "lookAt": [-26.4, 2.35, -18.2],
+        "lens": 32
+      },
+      "props": [
+        { "name": "magazine_1863", "from": [-28.5, 2.35, -18.0], "scaleTo": 0.85 },
+        { "name": "sundblom_canvas", "from": [-24.6, 2.55, -18.2], "scaleTo": 0.92 }
+      ],
+      "actors": [],
+      "fx": [{ "type": "sparkles", "count": 52 }],
+      "sfx": []
+    },
+    {
+      "id": "s20",
+      "beat": "P7 Galería · heroFlow admira cuadro",
+      "t0": 40.0,
+      "t1": 43.2,
+      "set": "santaCocaWorld",
+      "lighting": "exterior-sunny",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "y creó al abuelito alegre y realista",
+      "camera": {
+        "move": "pushIn",
+        "from": [-26.0, 1.48, -11.4],
+        "to": [-25.9, 1.44, -12.0],
+        "lookAt": [-25.8, 1.42, -16.8],
+        "lens": 32
+      },
+      "props": [
+        { "name": "sundblom_canvas", "from": [-24.8, 2.65, -18.2], "scaleTo": 0.95 }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-27.0, 0.24, -15.8],
+          "facing": 1,
+          "pose": "hand-on-hip",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 62 }],
+      "sfx": [{ "at": 0.14, "type": "sparkle" }]
+    },
+    {
+      "id": "s21",
+      "beat": "P7 Trineo volando · Aéreo nocturno",
+      "t0": 43.2,
+      "t1": 46.5,
+      "set": "santaCocaWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "que conquistó el planeta entero.",
+      "camera": {
+        "move": "arcRight",
+        "exact": true,
+        "from": [-2.0, 8.8, 5.5],
+        "to": [2.2, 8.2, 6.2],
+        "lookAt": [0.0, 6.8, -9.5],
+        "lens": 32
+      },
+      "props": [
+        {
+          "name": "trineo_santa",
+          "from": [-12.0, 6.2, -8.5],
+          "moveTo": [12.0, 7.6, -10.5],
+          "bounce": { "amp": 0.35, "freq": 1.4 }
+        }
+      ],
+      "actors": [],
+      "fx": [{ "type": "sparkles", "count": 76 }],
+      "sfx": [{ "at": 0.1, "type": "whoosh" }, { "at": 1.1, "type": "sparkle" }]
+    },
+    {
+      "id": "s22",
+      "beat": "P8 Remate · Contrapicado épico heroFlow",
+      "t0": 46.5,
+      "t1": 48.8,
+      "set": "santaCocaWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "No inventaron el color rojo,",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.0, 0.32, 3.95],
+        "to": [0.0, 0.36, 3.65],
+        "lookAt": [0.0, 0.98, 1.2],
+        "lens": 32
+      },
+      "props": [
+        {
+          "name": "trineo_santa",
+          "from": [-6.0, 6.2, -9.5],
+          "moveTo": [6.0, 6.9, -10.5],
+          "bounce": { "amp": 0.25, "freq": 1.5 }
+        }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [0.0, 0, 1.2],
+          "facing": 1,
+          "pose": "arms-crossed",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "smug", "brows": "one-up", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 36 }],
+      "sfx": [{ "at": 0.08, "type": "pop" }]
+    },
+    {
+      "id": "s23",
+      "beat": "P8 Remate · Amigo entra + camión atrás",
+      "t0": 48.8,
+      "t1": 51.0,
+      "set": "santaCocaWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "solo lo volvieron inolvidable…",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.0, 1.26, 4.45],
+        "to": [0.0, 1.22, 4.05],
+        "lookAt": [0.0, 0.98, 1.0],
+        "lens": 32
+      },
+      "props": [
+        {
+          "name": "camion_rojo",
+          "from": [-9.0, 0, -1.6],
+          "moveTo": [8.0, 0, -1.6],
+          "spinWheels": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-0.65, 0, 1.2],
+          "facing": 1,
+          "pose": "hand-on-hip",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }
+          ]
+        },
+        {
+          "id": "amigo1",
+          "pos": [1.85, 0, 1.1],
+          "moveTo": [0.72, 0, 1.1],
+          "cycle": "walk",
+          "jumpArc": 0.22,
+          "facing": -1,
+          "pose": "wave",
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 56 }],
+      "sfx": [{ "at": 0.12, "type": "sparkle" }]
+    },
+    {
+      "id": "s24",
+      "beat": "P8 Remate · Bucle hacia valla 1931",
+      "t0": 51.0,
+      "t1": 54.0,
+      "set": "santaCocaWorld",
+      "lighting": "dream-night-blue",
+      "softGodRay": true,
+      "transitionIn": "cut",
+      "narration": "aunque medio mundo siga creyendo el cuento.",
+      "camera": {
+        "move": "revealPullback",
+        "from": [0.0, 1.35, 4.4],
+        "to": [0.0, 4.8, 5.2],
+        "lookAt": [0.0, 1.1, 0.8],
+        "lookAtTo": [0.0, 7.6, -5.0],
+        "lens": 32
+      },
+      "props": [],
+      "actors": [
+        {
+          "id": "heroFlow",
+          "pos": [-0.65, 0, 1.2],
+          "facing": 1,
+          "pose": "shrug",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "smug", "brows": "one-up", "mouth": "smirk" }
+          ]
+        },
+        {
+          "id": "amigo1",
+          "pos": [0.72, 0, 1.1],
+          "facing": -1,
+          "pose": "shrug",
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "flat", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 48 }],
+      "sfx": [{ "at": 0.05, "type": "pop" }]
+    }
+  ]
+}
